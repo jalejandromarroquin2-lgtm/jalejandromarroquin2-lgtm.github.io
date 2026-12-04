@@ -563,7 +563,7 @@ footer .rec{font:600 .7rem/1 var(--display);letter-spacing:.14em}
 /* barra fija de contacto en celular */
 .mcta{display:none}
 @media (max-width:640px){
-  .stage{height:clamp(300px,90vw,400px)}
+  .stage{height:clamp(340px,96vw,420px)}
   .stage .cut{height:90%}
   .hero-foot{gap:12px}
   .pitch{font-size:.9rem}
@@ -622,7 +622,7 @@ footer .rec{font:600 .7rem/1 var(--display);letter-spacing:.14em}
 @media (max-width:560px){.svc .pic{aspect-ratio:1}.svc h3{font-size:1.15rem;margin-top:10px}.svc p{font-size:.85rem;line-height:1.45}}
 /* celular: la foto ya no llena la pantalla */
 @media (max-width:640px){
-  .stage{height:260px}
+  .stage{height:clamp(340px,96vw,420px)}
   .stage .cut{height:100%;transform:translateX(-40%)}
   .stage .face{width:40px;top:10%}
   .results .sum h2{font-size:2.1rem}
@@ -631,6 +631,37 @@ footer .rec{font:600 .7rem/1 var(--display);letter-spacing:.14em}
 .sec-head p a{color:var(--fg)}
 .foot-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:10px}
 .foot-links a{color:inherit;opacity:.8;font-size:.9rem}
+
+.bytype{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:22px 0 0}
+.bytype .label{margin-right:6px}
+.bytype a{font:500 .78rem/1 var(--display);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--fg);border:1px solid var(--fg);padding:10px 14px}
+.bytype a:hover{background:var(--fg);color:var(--bg)}
+.vid video.peek{outline:2px solid var(--rec);outline-offset:-2px}
+/* monitor de reels en la portada */
+.stage h1{z-index:3}
+.stage h1 .l2{filter:drop-shadow(0 0 1px rgba(0,0,0,.9)) drop-shadow(0 0 8px rgba(0,0,0,.55))}
+.cam .bar .rec,.cam figcaption b{color:#9DB0FF}
+.cam .bar .rec::before{background:#9DB0FF}
+.monitor{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:66%;display:flex;align-items:flex-end;gap:clamp(8px,1.3cqi,18px);z-index:2}
+.cam{position:relative;margin:0;height:100%;aspect-ratio:9/16;background:#000;overflow:hidden;outline:1px solid rgba(242,239,232,.28)}
+.cam.c1{height:82%}.cam.c3{height:90%}
+.cam.c2{outline:2px solid var(--rec);outline-offset:3px}
+.cam video{display:block;width:100%;height:100%;object-fit:cover}
+.cam .bar{position:absolute;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:9px 10px 18px;font:500 .62rem/1 var(--display);letter-spacing:.14em;color:#F2EFE8;background:linear-gradient(rgba(0,0,0,.6),transparent);z-index:1}
+.cam .bar .rec{margin:0}
+.cam .bar .rec::before{width:7px;height:7px}
+.cam .tc{font-variant-numeric:tabular-nums}
+.cam figcaption{position:absolute;inset:auto 0 0;padding:22px 10px 9px;font:500 .62rem/1.35 var(--display);letter-spacing:.12em;text-transform:uppercase;color:#F2EFE8;background:linear-gradient(transparent,rgba(0,0,0,.7))}
+.cam figcaption b{display:block;color:var(--rec);font-weight:600}
+.top::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:calc(var(--sp,0)*100%);background:var(--rec)}
+@media (max-width:640px){
+  .stage{height:clamp(340px,96vw,420px)}
+  .monitor{height:57%;gap:7px}
+  .cam figcaption{display:none}
+  .cam .bar{padding:6px 6px 12px;font-size:.5rem;letter-spacing:.08em}
+  .cam .bar .tc{display:none}
+  .cam figcaption{padding:14px 6px 6px;font-size:.5rem;letter-spacing:.06em}
+}
 </style>
 
 </head>
@@ -659,8 +690,11 @@ footer .rec{font:600 .7rem/1 var(--display);letter-spacing:.14em}
       </div>
       <div class="stage">
         <h1 aria-label="José Marroquín"><span class="l1">José</span><span class="l2">Marroquín</span></h1>
-        <img class="cut" src="media/jose-cut3.webp" alt="José Marroquín" width="800" height="800" fetchpriority="high">
-        <img class="face" src="media/jos-face.png" alt="" width="235" height="268" aria-hidden="true">
+        <div class="monitor" aria-label="Reels recientes de clientes">
+          <figure class="cam c1"><div class="bar" aria-hidden="true"><span class="rec">REC</span><span class="tc">00:00:00:00</span></div><video data-loop src="media/hero/loop-beguater.mp4" poster="media/hero/loop-beguater.jpg" muted loop playsinline autoplay preload="auto" aria-label="Beguater · tour de tienda"></video><figcaption><b>CAM A</b>Beguater · tour de tienda</figcaption></figure>
+          <figure class="cam c2"><div class="bar" aria-hidden="true"><span class="rec">REC</span><span class="tc">00:00:00:00</span></div><video data-loop src="media/hero/loop-arena.mp4" poster="media/hero/loop-arena.jpg" muted loop playsinline autoplay preload="auto" aria-label="Arena · open water El Estor"></video><figcaption><b>CAM B</b>Arena · open water El Estor</figcaption></figure>
+          <figure class="cam c3"><div class="bar" aria-hidden="true"><span class="rec">REC</span><span class="tc">00:00:00:00</span></div><video data-loop src="media/hero/loop-hazbun.mp4" poster="media/hero/loop-hazbun.jpg" muted loop playsinline autoplay preload="auto" aria-label="Andrew Hazbun · reel"></video><figcaption><b>CAM C</b>Andrew Hazbun · reel</figcaption></figure>
+        </div>
       </div>
       <div class="hero-foot">
         <div><p class="roles">Creativo audiovisual<i>/</i>Community manager<i>/</i>Diseño gráfico<i>/</i>Edición de video</p><p class="pitch">Hago posts, reels y anuncios para marcas que quieren verse bien en redes y vender más. Remoto, por proyecto o por mes.</p></div>
@@ -724,6 +758,7 @@ footer .rec{font:600 .7rem/1 var(--display);letter-spacing:.14em}
         <li><a href="#resultados" data-open><span class="n">06</span><span class="t">Resultados</span><span class="d">Cifras de cada cliente</span></a></li>
         <li class="sep"><a href="#anteriores"><span class="n">—</span><span class="t">Proyectos anteriores</span><span class="d">Automatic Assets · SISAP · SPI · salud y tecnología</span></a></li>
       </ol>
+      <p class="bytype"><span class="label">Ver por tipo</span><a href="#video">Reels y video</a><a href="#diseno">Diseño y marca</a><a href="#resultados" data-open>Pauta y cifras</a><a href="#hazbun">Sitios web</a></p>
     </div>
   </nav>
 
@@ -1204,7 +1239,7 @@ footer .rec{font:600 .7rem/1 var(--display);letter-spacing:.14em}
     new IntersectionObserver(function(e){ hv=e[0].isIntersecting; upd(); }).observe(hero);
     new IntersectionObserver(function(e){ cv=e[0].isIntersecting; upd(); }).observe(ct); }
   // pause other videos when one plays
-  var vids=[].slice.call(document.querySelectorAll('video'));
+  var vids=[].slice.call(document.querySelectorAll('video:not([data-loop])'));
   vids.forEach(function(v){ v.addEventListener('play',function(){ vids.forEach(function(o){ if(o!==v) o.pause(); }); }); });
   document.querySelectorAll('[data-copy]').forEach(function(btn){
     btn.addEventListener('click',function(){
@@ -1213,6 +1248,29 @@ footer .rec{font:600 .7rem/1 var(--display);letter-spacing:.14em}
       try{ navigator.clipboard.writeText(t).then(function(){ btn.textContent='Copiado'; setTimeout(function(){btn.textContent=orig;},1800); }, sel); }catch(e){ sel(); }
     });
   });
+
+  // portada: loops de reels con timecode
+  var loops=[].slice.call(document.querySelectorAll('video[data-loop]'));
+  var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function pad(n){return (n<10?'0':'')+n;}
+  if(still){ loops.forEach(function(v){v.removeAttribute('autoplay');v.pause();}); }
+  else {
+    if('IntersectionObserver' in window){ var io=new IntersectionObserver(function(es){ es.forEach(function(e){ var v=e.target; if(e.isIntersecting){var p=v.play(); if(p&&p.catch)p.catch(function(){});} else v.pause(); }); }); loops.forEach(function(v){ io.observe(v); }); }
+    (function tick(){ loops.forEach(function(v,i){ var t=v.currentTime+i*7, f=Math.floor(t*30); var el=v.parentNode.querySelector('.tc'); if(el) el.textContent='00:'+pad(Math.floor(f/1800)%60)+':'+pad(Math.floor(f/30)%60)+':'+pad(f%30); }); requestAnimationFrame(tick); })();
+  }
+
+  // vista previa al pasar el mouse en los reels (solo computadora)
+  if(window.matchMedia&&matchMedia('(hover:hover) and (pointer:fine)').matches&&!still){
+    document.querySelectorAll('.vid video').forEach(function(v){
+      v.addEventListener('mouseenter',function(){ if(!v.paused) return; v.muted=true; v.classList.add('peek'); var p=v.play(); if(p&&p.catch)p.catch(function(){}); });
+      v.addEventListener('mouseleave',function(){ if(v.classList.contains('peek')){ v.pause(); v.classList.remove('peek'); } });
+      v.addEventListener('click',function(){ if(v.classList.contains('peek')){ v.classList.remove('peek'); v.muted=false; } });
+    });
+  }
+  // línea de tiempo de scroll en el encabezado
+  var topb=document.querySelector('.top');
+  function sp(){ var h=document.documentElement; var p=h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight); topb.style.setProperty('--sp',p.toFixed(4)); }
+  if(topb){ addEventListener('scroll',sp,{passive:true}); sp(); }
   document.querySelectorAll('[data-open]').forEach(function(a){a.addEventListener('click',function(){var r=document.getElementById('resultados');if(r)r.open=true;});});
   if(location.hash==='#resultados'){var r0=document.getElementById('resultados');if(r0)r0.open=true;}
 })();
