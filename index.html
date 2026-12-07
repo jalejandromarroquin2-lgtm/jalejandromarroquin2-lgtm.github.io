@@ -662,6 +662,40 @@ footer .rec{font:600 .7rem/1 var(--display);letter-spacing:.14em}
   .cam .bar .tc{display:none}
   .cam figcaption{padding:14px 6px 6px;font-size:.5rem;letter-spacing:.06em}
 }
+
+/* portada v3: retrato en visor */
+.stage2{display:grid;grid-template-columns:minmax(0,1fr) clamp(240px,30%,400px);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(14px,2.4vw,30px) clamp(22px,3vw,34px);padding-right:8px;container-type:inline-size}
+.name{margin:0;line-height:.86;font-weight:700;letter-spacing:-.01em}
+.name span{display:block;font-size:clamp(3.2rem,12.4cqi,10rem);white-space:nowrap}
+.name .l1{color:var(--fg);-webkit-text-stroke:0}
+.name .l2{color:transparent;-webkit-text-stroke:2px var(--fg)}
+.vf{position:relative;z-index:2;margin:0;aspect-ratio:4/5;background:#111;overflow:hidden;outline:1px solid rgba(242,239,232,.22);outline-offset:8px}
+.vf img{display:block;width:100%;height:100%;object-fit:cover}
+.vf .c{position:absolute;width:22px;height:22px;border:2px solid #F2EFE8;z-index:2}
+.vf .tl{top:12px;left:12px;border-right:0;border-bottom:0}.vf .tr{top:12px;right:12px;border-left:0;border-bottom:0}
+.vf .bl{bottom:12px;left:12px;border-right:0;border-top:0}.vf .br{bottom:12px;right:12px;border-left:0;border-top:0}
+.vf .af{position:absolute;left:24%;top:22%;width:40%;height:34%;border:1px solid #9DB0FF;z-index:2}
+.vf .af::before,.vf .af::after{content:"";position:absolute;left:50%;top:50%;background:#9DB0FF}
+.vf .af::before{width:10px;height:1px;transform:translate(-50%,-50%)}.vf .af::after{width:1px;height:10px;transform:translate(-50%,-50%)}
+.vf .vbar{position:absolute;left:0;right:0;display:flex;justify-content:space-between;padding:16px 42px;font:500 .66rem/1 var(--display);letter-spacing:.16em;color:#F2EFE8;z-index:2}
+.vf .vbar.vt{top:0;background:linear-gradient(rgba(0,0,0,.55),transparent)}
+.vf .vbar.vb{bottom:0;background:linear-gradient(transparent,rgba(0,0,0,.55))}
+.vf .vbar .rec{margin:0;color:#9DB0FF}.vf .vbar .rec::before{background:#9DB0FF}
+.vf .tc{font-variant-numeric:tabular-nums}
+.reelrow{padding-block:0 clamp(36px,5vw,60px)}
+.reelrow .label{margin:0 0 14px}
+.reelrow .monitor{position:static;transform:none;height:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.6vw,18px);max-width:640px}
+.reelrow .cam,.reelrow .cam.c1,.reelrow .cam.c3{height:auto;width:100%}
+@media (max-width:760px){
+  .stage2{grid-template-columns:1fr;gap:26px}
+  .name span{font-size:19.5cqi}
+  .vf{outline-offset:6px}
+  .vf .vbar{padding:14px 40px}
+  .reelrow .monitor{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin-inline:calc(var(--pad,16px)*-1);padding-inline:var(--pad,16px);scrollbar-width:none}
+  .reelrow .monitor::-webkit-scrollbar{display:none}
+  .reelrow .cam{flex:0 0 42vw;scroll-snap-align:start}
+  .reelrow .cam figcaption{display:block}
+}
 </style>
 
 </head>
@@ -688,13 +722,15 @@ footer .rec{font:600 .7rem/1 var(--display);letter-spacing:.14em}
         <span class="label"><span class="on"></span>Disponible · remoto · freelance o por proyecto</span>
         <span class="label">JOS Studio · Guatemala · 2026</span>
       </div>
-      <div class="stage">
-        <h1 aria-label="José Marroquín"><span class="l1">José</span><span class="l2">Marroquín</span></h1>
-        <div class="monitor" aria-label="Reels recientes de clientes">
-          <figure class="cam c1"><div class="bar" aria-hidden="true"><span class="rec">REC</span><span class="tc">00:00:00:00</span></div><video data-loop src="media/hero/loop-beguater.mp4" poster="media/hero/loop-beguater.jpg" muted loop playsinline autoplay preload="auto" aria-label="Beguater · tour de tienda"></video><figcaption><b>CAM A</b>Beguater · tour de tienda</figcaption></figure>
-          <figure class="cam c2"><div class="bar" aria-hidden="true"><span class="rec">REC</span><span class="tc">00:00:00:00</span></div><video data-loop src="media/hero/loop-arena.mp4" poster="media/hero/loop-arena.jpg" muted loop playsinline autoplay preload="auto" aria-label="Arena · open water El Estor"></video><figcaption><b>CAM B</b>Arena · open water El Estor</figcaption></figure>
-          <figure class="cam c3"><div class="bar" aria-hidden="true"><span class="rec">REC</span><span class="tc">00:00:00:00</span></div><video data-loop src="media/hero/loop-hazbun.mp4" poster="media/hero/loop-hazbun.jpg" muted loop playsinline autoplay preload="auto" aria-label="Andrew Hazbun · reel"></video><figcaption><b>CAM C</b>Andrew Hazbun · reel</figcaption></figure>
-        </div>
+      <div class="stage2">
+        <h1 class="name" aria-label="José Marroquín"><span class="l1">José</span><span class="l2">Marroquín</span></h1>
+        <figure class="vf">
+          <img src="media/jose.jpg" alt="José Marroquín, creativo audiovisual en Guatemala" width="600" height="750" fetchpriority="high">
+          <span class="c tl"></span><span class="c tr"></span><span class="c bl"></span><span class="c br"></span>
+          <span class="af" aria-hidden="true"></span>
+          <div class="vbar vt" aria-hidden="true"><span class="rec">REC</span><span class="tc" data-clock>00:00:00:00</span></div>
+          <div class="vbar vb" aria-hidden="true"><span>CAM A</span><span>Guatemala</span></div>
+        </figure>
       </div>
       <div class="hero-foot">
         <div><p class="roles">Creativo audiovisual<i>/</i>Community manager<i>/</i>Diseño gráfico<i>/</i>Edición de video</p><p class="pitch">Hago posts, reels y anuncios para marcas que quieren verse bien en redes y vender más. Remoto, por proyecto o por mes.</p></div>
@@ -702,6 +738,15 @@ footer .rec{font:600 .7rem/1 var(--display);letter-spacing:.14em}
           <a class="btn solid" href="#trabajo">Ver trabajo ↓</a>
           <a class="btn" href="https://wa.me/50247408288?text=Hola%20Jos%C3%A9%2C%20vi%20tu%20portafolio%20y%20quiero%20cotizar%20un%20proyecto." target="_blank" rel="noopener">Cotizar por WhatsApp ↗</a>
         </div>
+      </div>
+    </div>
+
+    <div class="wrap reelrow">
+      <p class="label">En edición · reels de clientes actuales</p>
+      <div class="monitor" aria-label="Reels recientes de clientes">
+        <figure class="cam c1"><div class="bar" aria-hidden="true"><span class="rec">REC</span><span class="tc">00:00:00:00</span></div><video data-loop src="media/hero/loop-beguater.mp4" poster="media/hero/loop-beguater.jpg" muted loop playsinline autoplay preload="auto" aria-label="Beguater · tour de tienda"></video><figcaption><b>CAM A</b>Beguater · tour de tienda</figcaption></figure>
+        <figure class="cam c2"><div class="bar" aria-hidden="true"><span class="rec">REC</span><span class="tc">00:00:00:00</span></div><video data-loop src="media/hero/loop-arena.mp4" poster="media/hero/loop-arena.jpg" muted loop playsinline autoplay preload="auto" aria-label="Arena · open water El Estor"></video><figcaption><b>CAM B</b>Arena · open water El Estor</figcaption></figure>
+        <figure class="cam c3"><div class="bar" aria-hidden="true"><span class="rec">REC</span><span class="tc">00:00:00:00</span></div><video data-loop src="media/hero/loop-hazbun.mp4" poster="media/hero/loop-hazbun.jpg" muted loop playsinline autoplay preload="auto" aria-label="Andrew Hazbun · reel"></video><figcaption><b>CAM C</b>Andrew Hazbun · reel</figcaption></figure>
       </div>
     </div>
 
@@ -1259,6 +1304,10 @@ footer .rec{font:600 .7rem/1 var(--display);letter-spacing:.14em}
     (function tick(){ loops.forEach(function(v,i){ var t=v.currentTime+i*7, f=Math.floor(t*30); var el=v.parentNode.querySelector('.tc'); if(el) el.textContent='00:'+pad(Math.floor(f/1800)%60)+':'+pad(Math.floor(f/30)%60)+':'+pad(f%30); }); requestAnimationFrame(tick); })();
   }
 
+
+  // reloj del visor
+  var clk=document.querySelector('[data-clock]'), t0=performance.now();
+  if(clk&&!still){ (function c(){ var f=Math.floor((performance.now()-t0)/1000*24); clk.textContent='00:'+pad(Math.floor(f/1440)%60)+':'+pad(Math.floor(f/24)%60)+':'+pad(f%24); requestAnimationFrame(c); })(); }
   // vista previa al pasar el mouse en los reels (solo computadora)
   if(window.matchMedia&&matchMedia('(hover:hover) and (pointer:fine)').matches&&!still){
     document.querySelectorAll('.vid video').forEach(function(v){
