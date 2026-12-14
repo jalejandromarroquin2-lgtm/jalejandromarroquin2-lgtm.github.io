@@ -2,10 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://josemarroquin.me/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://josemarroquin.me/media/ahsc-web-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://josemarroquin.me/media/jp-jubilacion.jpg</image:loc></image:image>
+    <image:image><image:loc>https://josemarroquin.me/media/jp-banco.jpg</image:loc></image:image>
+    <image:image><image:loc>https://josemarroquin.me/media/jp-renta-fija.jpg</image:loc></image:image>
+    <image:image><image:loc>https://josemarroquin.me/media/jp-tarjeta.jpg</image:loc></image:image>
     <image:image><image:loc>https://josemarroquin.me/media/ahsc-web-m.jpg</image:loc></image:image>
     <image:image><image:loc>https://josemarroquin.me/media/arena-airsonic.jpg</image:loc></image:image>
     <image:image><image:loc>https://josemarroquin.me/media/arena-airspeed.jpg</image:loc></image:image>
