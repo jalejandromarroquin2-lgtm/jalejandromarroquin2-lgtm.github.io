@@ -698,6 +698,31 @@ footer .rec{font:600 .7rem/1 var(--display);letter-spacing:.14em}
   .reelrow .cam{flex:0 0 42vw;scroll-snap-align:start}
   .reelrow .cam figcaption{display:block}
 }
+
+/* home corta 25/12/2026: para quién, más proyectos, cómo trabajo */
+.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.who article{background:var(--surface);padding:24px 22px 22px;border-top:3px solid var(--accent);display:flex;flex-direction:column;gap:10px}
+.who h3{font-size:clamp(1.4rem,2.4vw,1.9rem);font-weight:600}
+.who p{margin:0;color:var(--muted);font-size:.95rem;flex:1}
+.who p.label{flex:0;color:var(--accent)}
+.who a{color:var(--fg);font:600 .8rem/1 var(--display);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;margin-top:6px}
+.who a:hover{color:var(--accent)}
+.more-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.more-grid a{display:block;text-decoration:none;color:inherit}
+.more-grid .pic{display:block;aspect-ratio:4/5;overflow:hidden;background:var(--surface)}
+.more-grid .pic img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.more-grid a:hover .pic img{transform:scale(1.04)}
+.more-grid .label{margin:14px 0 0;color:var(--accent)}
+.more-grid h3{font-size:1.3rem;font-weight:600;margin-top:6px}
+.more-grid a:hover h3{color:var(--accent)}
+.more-grid p{margin:6px 0 0;color:var(--muted);font-size:.9rem}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.steps div{border-top:2px solid var(--fg);padding-top:18px}
+.steps .n{font:500 .9rem/1 var(--display);letter-spacing:.16em;color:var(--accent);display:block;margin-bottom:12px}
+.steps h3{font-size:clamp(1.3rem,2.2vw,1.7rem);font-weight:600}
+.steps p{margin:8px 0 0;color:var(--muted);font-size:.95rem}
+.more-link{margin:18px 0 0}
+@media (max-width:900px){.who{grid-template-columns:1fr}.more-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:1fr}}
 </style>
 
 </head>
@@ -709,10 +734,11 @@ footer .rec{font:600 .7rem/1 var(--display);letter-spacing:.14em}
       <a href="#servicios" class="hide-s">Servicios</a>
       <a href="#trabajo">Trabajo</a>
       <a href="#hazbun" class="hide-s">Sitio web</a>
-      <a href="#video">Video</a>
+      <a href="/portafolio/#video">Video</a>
       <a href="#hola" class="hide-s">Sobre mí</a>
       <a href="#resultados" class="hide-s" data-open>Resultados</a>
       <a href="#contacto">Contacto</a>
+      <a href="/portafolio/" class="hide-s">Portafolio</a>
     </nav>
   </div>
 </header>
@@ -761,7 +787,7 @@ footer .rec{font:600 .7rem/1 var(--display);letter-spacing:.14em}
     <div class="wrap rbody">
       <div class="stat-row">
         <div class="stat"><b class="num">125,517</b><span>reproducciones en 6 reels de Arena y Beguater</span></div>
-        <div class="stat"><b class="num">+1,917</b><span>seguidores nuevos en un mes entre tres cuentas de Instagram</span></div>
+        <div class="stat"><b class="num">+1,917</b><span>seguidores nuevos en un mes en las cuentas de Arena y Beguater</span></div>
         <div class="stat"><b class="num">81</b><span>piezas publicadas en el mes, 100% de la cuota</span></div>
         <div class="stat"><b class="num">4.44%</b><span>CTR de la pauta en Instagram, con 23,858 cuentas alcanzadas</span></div>
       </div>
@@ -774,6 +800,20 @@ footer .rec{font:600 .7rem/1 var(--display);letter-spacing:.14em}
       <p class="note">Interacción del sector: Rival IQ, comercio minorista en Instagram. Pauta: panel de promociones de Instagram, verificado el 15/09/2026.</p>
     </div>
   </details>
+
+  <section class="block paper" id="para-quien" aria-labelledby="h-who">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="h-who">¿Para quién trabajo?</h2>
+        <p>Tres tipos de cliente. Si eres uno de ellos, ya sé por dónde empezar.</p>
+      </div>
+      <div class="who">
+        <article><p class="label">Tiendas y emprendimientos</p><h3>Vender más en redes</h3><p>Llevo la cuenta completa: parrilla mensual, posts y carruseles, reels grabados en tu local y pauta en Meta con reporte de resultados. Como hago con Arena Racing GT y Beguater.</p><a href="#arena">Ver el caso ↓</a></article>
+        <article><p class="label">Clínicas y servicios</p><h3>Que te encuentren y te escriban</h3><p>Sitio web, ficha de Google verificada, redes y anuncios que terminan en una conversación de WhatsApp. Como hice con Andrew Hazbun Specialized Center.</p><a href="#hazbun">Ver el caso ↓</a></article>
+        <article><p class="label">Agencias y marcas</p><h3>Edición, motion y reels por encargo</h3><p>Piezas sueltas o volumen mensual, en remoto, con rondas de cambios acotadas y entrega puntual. Como hago para JP Financial (Madrid) vía la agencia Hey Paul.</p><a href="/portafolio/#jp-financial">Ver el caso ↗</a></article>
+      </div>
+    </div>
+  </section>
 
   <section class="block paper" id="servicios" aria-labelledby="h-svc">
     <div class="wrap">
@@ -794,18 +834,14 @@ footer .rec{font:600 .7rem/1 var(--display);letter-spacing:.14em}
 
   <nav class="paper" id="trabajo" aria-label="Índice de proyectos">
     <div class="wrap index">
-      <p class="label">Índice</p>
+      <p class="label">Trabajo · tres casos completos</p>
       <ol>
         <li><a href="#arena"><span class="n">01</span><span class="t">Arena Racing GT</span><span class="d">Actual · redes, video, pauta</span></a></li>
         <li><a href="#beguater"><span class="n">02</span><span class="t">Beguater + Finis</span><span class="d">Actual · redes, video, pauta</span></a></li>
         <li><a href="#hazbun"><span class="n">03</span><span class="t">Andrew Hazbun</span><span class="d">Actual · sitio web, Google, redes, pauta</span></a></li>
-        <li><a href="#funnyride"><span class="n">04</span><span class="t">Funny Ride Go Karts</span><span class="d">Actual · imagen, redes, pauta</span></a></li>
-        <li><a href="#video"><span class="n">05</span><span class="t">Video</span><span class="d">Reels · motion · cobertura</span></a></li>
-        <li><a href="#jp-financial"><span class="n">06</span><span class="t">JP Financial</span><span class="d">Actual · reels para España, vía Hey Paul</span></a></li>
-        <li><a href="#resultados" data-open><span class="n">07</span><span class="t">Resultados</span><span class="d">Cifras de cada cliente</span></a></li>
-        <li class="sep"><a href="#anteriores"><span class="n">—</span><span class="t">Proyectos anteriores</span><span class="d">Automatic Assets · SISAP · SPI · salud y tecnología</span></a></li>
+        <li class="sep"><a href="/portafolio/"><span class="n">—</span><span class="t">Portafolio completo</span><span class="d">Funny Ride · Video · JP Financial · SISAP · Automatic Assets · SPI · salud</span></a></li>
       </ol>
-      <p class="bytype"><span class="label">Ver por tipo</span><a href="#video">Reels y video</a><a href="#diseno">Diseño y marca</a><a href="#resultados" data-open>Pauta y cifras</a><a href="#hazbun">Sitios web</a></p>
+      <p class="bytype"><span class="label">Ver por tipo</span><a href="/portafolio/#video">Reels y video</a><a href="/portafolio/#diseno">Diseño y marca</a><a href="#resultados" data-open>Pauta y cifras</a><a href="#hazbun">Sitios web</a></p>
     </div>
   </nav>
 
@@ -825,12 +861,9 @@ footer .rec{font:600 .7rem/1 var(--display);letter-spacing:.14em}
         <button class="piece" data-cap="Arena · Lentes Airspeed Mirror"><img src="media/arena-airspeed.jpg" alt="Post Arena lentes Airspeed Mirror" loading="lazy"><span class="cap">Carrusel · Airspeed Mirror</span></button>
         <button class="piece" data-cap="Arena · Traje Flowing"><img src="media/arena-flowing.jpg" alt="Post Arena traje Flowing" loading="lazy"><span class="cap">Post · Flowing</span></button>
         <button class="piece" data-cap="Arena · Gorra Moulded Pro II"><img src="media/arena-moulded.jpg" alt="Post Arena gorra Moulded Pro II" loading="lazy"><span class="cap">Post · Moulded Pro II</span></button>
-        <button class="piece" data-cap="Arena · Team Pro Solid"><img src="media/arena-teampro.jpg" alt="Post Arena traje Team Pro Solid" loading="lazy"><span class="cap">Post · Team Pro Solid</span></button>
-        <button class="piece" data-cap="Arena · Pataletas Powerfin Pro II"><img src="media/arena-powerfin.jpg" alt="Carrusel Arena pataletas Powerfin Pro II" loading="lazy"><span class="cap">Carrusel · Powerfin Pro II</span></button>
-        <button class="piece" data-cap="Arena · Mochila All Set Mesh 40L"><img src="media/arena-mochila.jpg" alt="Post Arena mochila All Set Mesh" loading="lazy"><span class="cap">Post · All Set Mesh 40L</span></button>
-        <button class="piece" data-cap="Arena · Afiches gran formato para puertas de gimnasio"><img src="media/arena-puertas.jpg" alt="Montaje de afiches Arena en puertas de gimnasio" loading="lazy" style="object-fit:cover"><span class="cap">Impreso · puertas de gimnasio</span></button>
       </div>
     </div>
+      <p class="more-link"><a class="btn" href="/portafolio/#arena">Ver todas las piezas ↗</a></p>
   </section>
 
   <!-- BEGUATER -->
@@ -849,13 +882,10 @@ footer .rec{font:600 .7rem/1 var(--display);letter-spacing:.14em}
         <button class="piece" data-cap="Beguater · Audífonos subacuáticos FINIS"><img src="media/beg-audifonos.jpg" alt="Post Beguater audífonos FINIS" loading="lazy"><span class="cap">Post · Nada con tu música</span></button>
         <button class="piece" data-cap="Beguater · Lentes Cobra Ultra Swipe"><img src="media/beg-cobra.jpg" alt="Post Beguater lentes Cobra Ultra Swipe" loading="lazy"><span class="cap">Post · Adiós al empañado</span></button>
         <button class="piece" data-cap="Beguater · Alignment Kickboard FINIS"><img src="media/beg-kickboard.jpg" alt="Carrusel Beguater tabla de patada" loading="lazy"><span class="cap">Carrusel · Alineación</span></button>
-        <button class="piece" data-cap="Beguater · Mochila Mad Wave City 22L"><img src="media/beg-mochila.jpg" alt="Post Beguater mochila Mad Wave" loading="lazy"><span class="cap">Post · Lleva todo a la piscina</span></button>
-        <button class="piece" data-cap="Beguater · Foil Monofin FINIS"><img src="media/beg-monofin.jpg" alt="Carrusel Beguater monoaleta FINIS" loading="lazy"><span class="cap">Carrusel · Patada de delfín</span></button>
-        <button class="piece" data-cap="Finis Guatemala · Pataletas Edge, historia"><img src="media/finis-edge-historia.jpg" alt="Historia Finis Guatemala pataletas Edge" loading="lazy"><span class="cap">Finis Guatemala · historia</span></button>
-        <button class="piece" data-cap="Finis Guatemala · Snorkel frontal"><img src="media/finis-snorkel.jpg" alt="Post Finis Guatemala snorkel" loading="lazy"><span class="cap">Finis Guatemala · post</span></button>
       </div>
       <p class="note">Finis Guatemala (<a href="https://www.instagram.com/finisguatemala/" target="_blank" rel="noopener">@finisguatemala</a>) es la tercera cuenta del mismo cliente; lleva una línea gráfica propia en amarillo y negro.</p>
     </div>
+      <p class="more-link"><a class="btn" href="/portafolio/#beguater">Ver todas las piezas ↗</a></p>
   </section>
 
   <!-- AHSC -->
@@ -887,117 +917,46 @@ footer .rec{font:600 .7rem/1 var(--display);letter-spacing:.14em}
 
       <p class="label" style="margin:44px 0 14px">Logo, línea gráfica y redes</p>
       <div class="grid five" data-gallery>
-<button class="piece" data-cap="Andrew Hazbun Specialized Center"><img src="media/b/b030.jpg" alt="Andrew Hazbun Specialized Center" loading="lazy"></button>
-<button class="piece" data-cap="Andrew Hazbun Specialized Center"><img src="media/b/b031.jpg" alt="Andrew Hazbun Specialized Center" loading="lazy"></button>
-<button class="piece" data-cap="Andrew Hazbun Specialized Center"><img src="media/b/b032.jpg" alt="Andrew Hazbun Specialized Center" loading="lazy"></button>
-<button class="piece" data-cap="Andrew Hazbun Specialized Center"><img src="media/b/b033.jpg" alt="Andrew Hazbun Specialized Center" loading="lazy"></button>
-<button class="piece" data-cap="Andrew Hazbun Specialized Center"><img src="media/b/b034.jpg" alt="Andrew Hazbun Specialized Center" loading="lazy"></button>
-<button class="piece" data-cap="Andrew Hazbun Specialized Center"><img src="media/b/b035.jpg" alt="Andrew Hazbun Specialized Center" loading="lazy"></button>
-<button class="piece" data-cap="Andrew Hazbun Specialized Center"><img src="media/b/b036.jpg" alt="Andrew Hazbun Specialized Center" loading="lazy"></button>
-<button class="piece" data-cap="Andrew Hazbun Specialized Center"><img src="media/b/b037.jpg" alt="Andrew Hazbun Specialized Center" loading="lazy"></button>
-<button class="piece" data-cap="Andrew Hazbun Specialized Center"><img src="media/b/b038.jpg" alt="Andrew Hazbun Specialized Center" loading="lazy"></button>
-<button class="piece" data-cap="Andrew Hazbun Specialized Center"><img src="media/b/b039.jpg" alt="Andrew Hazbun Specialized Center" loading="lazy"></button>
-<button class="piece" data-cap="Andrew Hazbun Specialized Center"><img src="media/b/b040.jpg" alt="Andrew Hazbun Specialized Center" loading="lazy"></button>
-</div>
+        <button class="piece" data-cap="Andrew Hazbun Specialized Center"><img src="media/b/b030.jpg" alt="Andrew Hazbun Specialized Center" loading="lazy"></button>
+        <button class="piece" data-cap="Andrew Hazbun Specialized Center"><img src="media/b/b031.jpg" alt="Andrew Hazbun Specialized Center" loading="lazy"></button>
+        <button class="piece" data-cap="Andrew Hazbun Specialized Center"><img src="media/b/b032.jpg" alt="Andrew Hazbun Specialized Center" loading="lazy"></button>
+        <button class="piece" data-cap="Andrew Hazbun Specialized Center"><img src="media/b/b033.jpg" alt="Andrew Hazbun Specialized Center" loading="lazy"></button>
+        <button class="piece" data-cap="Andrew Hazbun Specialized Center"><img src="media/b/b034.jpg" alt="Andrew Hazbun Specialized Center" loading="lazy"></button>
+      </div>
     </div>
+      <p class="more-link"><a class="btn" href="/portafolio/#hazbun">Ver todas las piezas ↗</a></p>
   </section>
 
-  <!-- FUNNY RIDE -->
-  <section class="block paper" id="funnyride" aria-labelledby="h-fr">
+  <!-- MÁS PROYECTOS -->
+  <section class="block paper" id="mas" aria-labelledby="h-mas">
     <div class="wrap">
       <div class="sec-head">
-        <h2 data-n="04" id="h-fr"><span class="status now">Cliente actual</span>Funny Ride Go Karts<small>Pista de go karts · imagen gráfica, redes y pauta</small></h2>
-        <div>
-          <p>Imagen gráfica, mascotas en 3D hechas con IA (Peter y Patrick), contenido para cumpleaños y eventos, y campañas de mensajes en Meta que terminan en una conversación de WhatsApp.</p>
-          <div class="did"><span>Imagen gráfica</span><span>Redes</span><span>Pauta</span><span>Sitio web</span></div>
-        </div>
+        <h2 id="h-mas">Más proyectos</h2>
+        <div><p>Todo el trabajo, con piezas, reels y cifras, está en el portafolio completo.</p><p style="margin-top:14px"><a class="btn" href="/portafolio/">Ver portafolio completo ↗</a></p></div>
       </div>
-      <p class="win"><b>197</b> conversaciones de WhatsApp iniciadas desde los anuncios. <a href="#resultados" data-open>Ver más cifras</a></p>
-      <div class="grid five" data-gallery>
-<button class="piece" data-cap="Funny Ride Go Karts"><img src="media/b/b079.jpg" alt="Funny Ride Go Karts" loading="lazy"></button>
-<button class="piece" data-cap="Funny Ride Go Karts"><img src="media/b/b081.jpg" alt="Funny Ride Go Karts" loading="lazy"></button>
-<button class="piece" data-cap="Funny Ride Go Karts"><img src="media/b/b082.jpg" alt="Funny Ride Go Karts" loading="lazy"></button>
-<button class="piece" data-cap="Funny Ride Go Karts"><img src="media/b/b083.jpg" alt="Funny Ride Go Karts" loading="lazy"></button>
-<button class="piece" data-cap="Funny Ride Go Karts"><img src="media/b/b084.jpg" alt="Funny Ride Go Karts" loading="lazy"></button>
-<button class="piece" data-cap="Funny Ride Go Karts"><img src="media/b/b085.jpg" alt="Funny Ride Go Karts" loading="lazy"></button>
-<button class="piece" data-cap="Funny Ride Go Karts"><img src="media/b/b086.jpg" alt="Funny Ride Go Karts" loading="lazy"></button>
-<button class="piece" data-cap="Funny Ride Go Karts"><img src="media/b/b088.jpg" alt="Funny Ride Go Karts" loading="lazy"></button>
-<button class="piece" data-cap="Funny Ride Go Karts"><img src="media/b/b089.jpg" alt="Funny Ride Go Karts" loading="lazy"></button>
-<button class="piece" data-cap="Funny Ride Go Karts"><img src="media/b/b090.jpg" alt="Funny Ride Go Karts" loading="lazy"></button>
-</div>
+      <div class="more-grid">
+        <a href="/portafolio/#funnyride"><span class="pic"><img src="media/b/b079.jpg" alt="Funny Ride Go Karts, mascotas 3D" loading="lazy"></span><p class="label">Cliente actual</p><h3>Funny Ride Go Karts</h3><p>Imagen gráfica, mascotas 3D hechas con IA y campañas de WhatsApp en Meta.</p></a>
+        <a href="/portafolio/#video"><span class="pic"><img src="media/arena-lucero.jpg" alt="Reel de Arena con Lucero Mejía" loading="lazy"></span><p class="label">Reels y video</p><h3>Video</h3><p>Reels con reproducciones reales, motion graphics y cobertura de eventos.</p></a>
+        <a href="/portafolio/#jp-financial"><span class="pic"><img src="media/jp-jubilacion.jpg" alt="Reel de JP Financial" loading="lazy"></span><p class="label">Cliente actual · Madrid</p><h3>JP Financial</h3><p>Edición y motion para TikTok e Instagram, en remoto, vía la agencia Hey Paul.</p></a>
+        <a href="/portafolio/#anteriores"><span class="pic"><img src="media/b/b002.jpg" alt="Contenido para SISAP" loading="lazy"></span><p class="label">2019 – 2026</p><h3>Proyectos anteriores</h3><p>SISAP, Automatic Assets, SPI, Polux, Ecolimpio y marcas de salud y tecnología.</p></a>
+      </div>
     </div>
   </section>
 
-  <!-- VIDEO -->
-  <section class="block ink" id="video" aria-labelledby="h-vid">
+  <!-- CÓMO TRABAJO -->
+  <section class="block ink" id="proceso" aria-labelledby="h-proc">
     <div class="wrap">
       <div class="sec-head">
-        <h2 data-n="05" id="h-vid">Video<small>Guion, grabación con celular o cámara, edición y motion</small></h2>
-        <p>Reels verticales para las marcas que manejo hoy. Las cifras son reproducciones reales en Instagram. En septiembre, los reels con una persona al frente rindieron más que las fichas de producto.</p>
+        <h2 id="h-proc">Cómo trabajo</h2>
+        <p>Tres pasos. Sin reuniones eternas ni propuestas de 40 páginas.</p>
       </div>
-      <div class="vids">
-        <figure class="vid">
-          <video controls playsinline preload="none" poster="media/arena-como-llegar.jpg" src="media/hd/arena-como-llegar.mp4" aria-label="Video: Así llegas a nuestra tienda"></video>
-          <figcaption><h3>Así llegas a nuestra tienda</h3><span class="meta">Arena Racing GT · <b>13.3 mil reproducciones</b><br>Mapa animado en After Effects + recorrido real desde el parqueo · <a href="https://www.instagram.com/reel/DeSCqbTJHhz/" target="_blank" rel="noopener">ver en Instagram</a></span></figcaption>
-        </figure>
-        <figure class="vid">
-          <video controls playsinline preload="none" poster="media/arena-lucero.jpg" src="media/hd/arena-lucero.mp4" aria-label="Video: Lucero Mejía en la tienda"></video>
-          <figcaption><h3>Lucero Mejía en la tienda</h3><span class="meta">Arena Racing GT × @iamlucerogt · <b>59,891 reproducciones</b><br>Colaboración con nadadora; la pieza con más respuesta del mes (674 reacciones)</span></figcaption>
-        </figure>
-        <figure class="vid">
-          <video controls playsinline preload="none" poster="media/beguater-tour.jpg" src="media/hd/beguater-tour.mp4" aria-label="Video: Te llevamos de tour por la tienda"></video>
-          <figcaption><h3>Te llevamos de tour por la tienda</h3><span class="meta">Beguater · <b>24,591 reproducciones</b><br>Reel con pauta en Instagram</span></figcaption>
-        </figure>
-        <figure class="vid">
-          <video controls playsinline preload="none" poster="media/beguater-mochila.jpg" src="media/hd/beguater-mochila.mp4" aria-label="Video: Lo que no puede faltar en tu mochila"></video>
-          <figcaption><h3>Lo que no puede faltar en tu mochila</h3><span class="meta">Beguater · <b>18,612 reproducciones</b><br>Reel con presentadora, guion por producto</span></figcaption>
-        </figure>
-        <figure class="vid">
-          <video controls playsinline preload="none" poster="media/arena-recap-elestor.jpg" src="media/hd/arena-recap-elestor.mp4" aria-label="Video: Festival Nacional de Aguas Abiertas"></video>
-          <figcaption><h3>Festival Nacional de Aguas Abiertas</h3><span class="meta">Arena Racing GT · El Estor, 2026<br>Cobertura del evento y recap editado</span></figcaption>
-        </figure>
-        <figure class="vid">
-          <video controls playsinline preload="none" poster="media/ahsc-sonrisa.jpg" src="media/hd/ahsc-sonrisa.mp4" aria-label="Video: Diseño de sonrisa"></video>
-          <figcaption><h3>Diseño de sonrisa</h3><span class="meta">Andrew Hazbun Specialized Center<br>Reel para clínica dental, usado en pauta</span></figcaption>
-        </figure>
+      <div class="steps">
+        <div><span class="n">01</span><h3>Me cuentas qué vendes y a quién</h3><p>Una llamada o WhatsApp de 15 minutos. Reviso tus redes y tu competencia antes de hablar.</p></div>
+        <div><span class="n">02</span><h3>Propuesta en 48 horas</h3><p>Alcance, piezas al mes y precio cerrado, por escrito. Sin letra pequeña.</p></div>
+        <div><span class="n">03</span><h3>Producción y reporte</h3><p>Parrilla aprobada por ti, entregas semanales y un reporte mensual con números reales.</p></div>
       </div>
     </div>
   </section>
-
-
-  <!-- JP FINANCIAL -->
-  <section class="block paper" id="jp-financial" aria-labelledby="h-jp">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2 data-n="06" id="h-jp"><span class="status now">Cliente actual</span>JP Financial<small><a href="https://www.tiktok.com/@jpfinancial2024" target="_blank" rel="noopener">@jpfinancial2024</a> · asesoría financiera de Madrid · vía la agencia Hey Paul (España) · 2026</small></h2>
-        <div>
-          <p>Edito los reels a cámara de los asesores para TikTok e Instagram: elijo las tomas, limpio la voz, armo el ritmo y animo subtítulos, tarjetas con cifras e íconos y placas con la línea gráfica de la marca. Trabajo remoto con el equipo de Hey Paul y las correcciones llegan por Slack.</p>
-          <div class="did"><span>Edición</span><span>Motion graphics</span><span>Subtítulos</span><span>Audio</span></div>
-        </div>
-      </div>
-      <p class="win">Mis primeros 4 videos publicados suman más de <b>88 mil</b> reproducciones en TikTok.</p>
-      <div class="vids four">
-        <figure class="vid">
-          <video controls playsinline preload="none" poster="media/jp-jubilacion.jpg" src="media/hd/jp-jubilacion.mp4" aria-label="Video: ¿Quiero jubilarme a los 60?"></video>
-          <figcaption><h3>¿Quiero jubilarme a los 60?</h3><span class="meta">JP Financial · <b>45.2 mil reproducciones</b><br>Cálculo de la regla del 4 % animado en placa · <a href="https://www.tiktok.com/@jpfinancial2024/video/7715512908897193249" target="_blank" rel="noopener">ver en TikTok</a></span></figcaption>
-        </figure>
-        <figure class="vid">
-          <video controls playsinline preload="none" poster="media/jp-banco.jpg" src="media/hd/jp-banco.mp4" aria-label="Video: El banco me da un 3 % por mis 20.000 €"></video>
-          <figcaption><h3>El banco me da un 3 %</h3><span class="meta">JP Financial · <b>36.9 mil reproducciones</b><br>Gancho con la pregunta y cifras en tarjetas animadas · <a href="https://www.tiktok.com/@jpfinancial2024/video/7716986353933618471" target="_blank" rel="noopener">ver en TikTok</a></span></figcaption>
-        </figure>
-        <figure class="vid">
-          <video controls playsinline preload="none" poster="media/jp-renta-fija.jpg" src="media/hd/jp-renta-fija.mp4" aria-label="Video: ¿Quieres invertir sin arriesgar?"></video>
-          <figcaption><h3>¿Quieres invertir sin arriesgar?</h3><span class="meta">JP Financial · <b>5,510 reproducciones</b><br>Cinco tipos de renta fija con contador e ícono por tipo · <a href="https://www.tiktok.com/@jpfinancial2024/video/7716642252239506721" target="_blank" rel="noopener">ver en TikTok</a></span></figcaption>
-        </figure>
-        <figure class="vid">
-          <video controls playsinline preload="none" poster="media/jp-tarjeta.jpg" src="media/hd/jp-tarjeta.mp4" aria-label="Video: ¿Cómo uso mi primera tarjeta de crédito?"></video>
-          <figcaption><h3>¿Cómo uso mi primera tarjeta de crédito?</h3><span class="meta">JP Financial · primer video publicado<br>Las 5 reglas en una lista animada · <a href="https://www.tiktok.com/@jpfinancial2024/video/7714421660811545889" target="_blank" rel="noopener">ver en TikTok</a></span></figcaption>
-        </figure>
-      </div>
-      <p class="note">Reproducciones en TikTok al 14/12/2026. Material grabado por el cliente; mi trabajo es la edición, el motion y el audio.</p>
-    </div>
-  </section>
-
 
   <section class="ink grid-bg" id="hola" aria-labelledby="h-hola">
     <div class="wrap hola">
@@ -1022,268 +981,6 @@ footer .rec{font:600 .7rem/1 var(--display);letter-spacing:.14em}
     </div>
   </section>
 
-  <!-- PASADOS -->
-  <div class="era grid-bg" id="anteriores">
-    <div class="wrap">
-      <img class="face" src="media/jos-face.png" alt="" aria-hidden="true">
-      <p class="label">Hasta aquí, lo que hago hoy</p>
-      <h2>Proyectos<br><span>anteriores</span></h2>
-      <p>Empresas y marcas con las que trabajé antes, como empleado o por proyecto. Ya no los manejo, pero muestran el rango: ciberseguridad, salud, tecnología, video y branding.</p>
-    </div>
-  </div>
-
-  <!-- AUTOMATIC ASSETS -->
-  <section class="block paper" id="automatic-assets" aria-labelledby="h-aa">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2 data-n="08" id="h-aa"><span class="status past">Proyecto anterior · 2026</span>Automatic Assets<small>Empresa de IA y ciberseguridad · edición del podcast de Richard Voegt, CEO</small></h2>
-        <p>Edité el video de presentación y los cortes del podcast (en inglés): ritmo, subtítulos animados, títulos del orador y reels verticales para redes.</p>
-      </div>
-      <figure class="hvid">
-        <video controls playsinline preload="none" poster="media/aa-horizontal.jpg" src="media/hd/aa-horizontal.mp4" aria-label="Video: presentación de Richard Voegt, Automatic Assets"></video>
-        <figcaption><h3>Presentación de Richard Voegt</h3><span class="meta">Video horizontal · 1:50 · subtítulos, títulos y edición</span></figcaption>
-      </figure>
-      <p class="label" style="margin:40px 0 14px">Cortes verticales del podcast</p>
-      <div class="vids">
-          <figure class="vid"><video controls playsinline preload="none" poster="media/aa-reel1.jpg" src="media/hd/aa-reel1.mp4" aria-label="Video: reel 1 Automatic Assets"></video><figcaption><h3>Adopción de IA en empresas</h3><span class="meta">Reel a cámara con titulares animados</span></figcaption></figure>
-          <figure class="vid"><video controls playsinline preload="none" poster="media/aa-reel4.jpg" src="media/hd/aa-reel4.mp4" aria-label="Video: reel 4 Automatic Assets"></video><figcaption><h3>IA en banca y finanzas</h3><span class="meta">Corte del podcast con subtítulos</span></figcaption></figure>
-          <figure class="vid"><video controls playsinline preload="none" poster="media/aa-reel5.jpg" src="media/hd/aa-reel5.mp4" aria-label="Video: reel 5 Automatic Assets"></video><figcaption><h3>Un problema que no es solo de la IA</h3><span class="meta">Corte del podcast con subtítulos</span></figcaption></figure>
-        </div>
-    </div>
-  </section>
-
-  <!-- SISAP -->
-  <section class="block ink" id="sisap" aria-labelledby="h-sisap">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2 data-n="09" id="h-sisap"><span class="status past">Proyecto anterior · 2022 – 2026</span>SISAP<small>Regional Community Manager · ciberseguridad · 2022 – 2026</small></h2>
-        <p>Redes regionales de una empresa de ciberseguridad: contenido para varios países, campaña de LinkedIn Ads por país, la SISAP Cybersecurity Conference con transmisión en vivo (más de 3,000 registros y picos de 1,000 espectadores simultáneos), cápsulas en video y podcast corporativo.</p>
-      </div>
-      <div class="client"><div class="client-head"><div><h3>Contenido para redes</h3><p>Piezas regionales sobre amenazas y servicios de ciberseguridad. Publicadas sin logo ni datos de contacto por confidencialidad.</p></div><span class="tag">Diseño · copy</span></div>
-<div class="grid five" data-gallery>
-<button class="piece" data-cap="SISAP · contenido para redes"><img src="media/b/b002.jpg" alt="SISAP · contenido para redes" loading="lazy"></button>
-<button class="piece" data-cap="SISAP · contenido para redes"><img src="media/b/b003.jpg" alt="SISAP · contenido para redes" loading="lazy"></button>
-<button class="piece" data-cap="SISAP · contenido para redes"><img src="media/b/b004.jpg" alt="SISAP · contenido para redes" loading="lazy"></button>
-<button class="piece" data-cap="SISAP · contenido para redes"><img src="media/b/b005.jpg" alt="SISAP · contenido para redes" loading="lazy"></button>
-<button class="piece" data-cap="SISAP · contenido para redes"><img src="media/b/b006.jpg" alt="SISAP · contenido para redes" loading="lazy"></button>
-<button class="piece more" data-cap="SISAP · contenido para redes"><img src="media/b/b007.jpg" alt="SISAP · contenido para redes" loading="lazy"></button>
-<button class="piece more" data-cap="SISAP · contenido para redes"><img src="media/b/b008.jpg" alt="SISAP · contenido para redes" loading="lazy"></button>
-<button class="piece more" data-cap="SISAP · contenido para redes"><img src="media/b/b009.jpg" alt="SISAP · contenido para redes" loading="lazy"></button>
-<button class="piece more" data-cap="SISAP · contenido para redes"><img src="media/b/b010.jpg" alt="SISAP · contenido para redes" loading="lazy"></button>
-<button class="piece more" data-cap="SISAP · contenido para redes"><img src="media/b/b011.jpg" alt="SISAP · contenido para redes" loading="lazy"></button>
-</div>
-<button class="btn morebtn" type="button" data-more>Ver las 10 piezas</button></div>
-      <div class="client"><div class="client-head"><div><h3>SISAP Cybersecurity Conference</h3><p>Línea gráfica del evento anual y de cada sesión del webinar.</p></div><span class="tag">Línea gráfica · webinars</span></div>
-<div class="grid five" data-gallery>
-<button class="piece" data-cap="SISAP · Cybersecurity Conference"><img src="media/b/b012.jpg" alt="SISAP · Cybersecurity Conference" loading="lazy"></button>
-<button class="piece" data-cap="SISAP · Cybersecurity Conference"><img src="media/b/b013.jpg" alt="SISAP · Cybersecurity Conference" loading="lazy"></button>
-<button class="piece" data-cap="SISAP · Cybersecurity Conference"><img src="media/b/b014.jpg" alt="SISAP · Cybersecurity Conference" loading="lazy"></button>
-<button class="piece" data-cap="SISAP · Cybersecurity Conference"><img src="media/b/b015.jpg" alt="SISAP · Cybersecurity Conference" loading="lazy"></button>
-<button class="piece" data-cap="SISAP · Cybersecurity Conference"><img src="media/b/b016.jpg" alt="SISAP · Cybersecurity Conference" loading="lazy"></button>
-</div></div>
-      <div class="client"><div class="client-head"><div><h3>Eventos y transmisiones en vivo</h3><p>Montaje y operación de estudio, cámaras y transmisión para eventos presenciales e híbridos.</p></div><span class="tag">Producción · vMix</span></div>
-<div class="grid wide3" data-gallery>
-<button class="piece" data-cap="SISAP · eventos y transmisiones"><img src="media/b/b017.jpg" alt="SISAP · eventos y transmisiones" loading="lazy"></button>
-<button class="piece" data-cap="SISAP · eventos y transmisiones"><img src="media/b/b018.jpg" alt="SISAP · eventos y transmisiones" loading="lazy"></button>
-<button class="piece" data-cap="SISAP · eventos y transmisiones"><img src="media/b/b019.jpg" alt="SISAP · eventos y transmisiones" loading="lazy"></button>
-<button class="piece" data-cap="SISAP · eventos y transmisiones"><img src="media/b/b020.jpg" alt="SISAP · eventos y transmisiones" loading="lazy"></button>
-<button class="piece" data-cap="SISAP · eventos y transmisiones"><img src="media/b/b021.jpg" alt="SISAP · eventos y transmisiones" loading="lazy"></button>
-<button class="piece" data-cap="SISAP · eventos y transmisiones"><img src="media/b/b022.jpg" alt="SISAP · eventos y transmisiones" loading="lazy"></button>
-<button class="piece more" data-cap="SISAP · eventos y transmisiones"><img src="media/b/b023.jpg" alt="SISAP · eventos y transmisiones" loading="lazy"></button>
-<button class="piece more" data-cap="SISAP · eventos y transmisiones"><img src="media/b/b024.jpg" alt="SISAP · eventos y transmisiones" loading="lazy"></button>
-<button class="piece more" data-cap="SISAP · eventos y transmisiones"><img src="media/b/b025.jpg" alt="SISAP · eventos y transmisiones" loading="lazy"></button>
-<button class="piece more" data-cap="SISAP · eventos y transmisiones"><img src="media/b/b026.jpg" alt="SISAP · eventos y transmisiones" loading="lazy"></button>
-<button class="piece more" data-cap="SISAP · eventos y transmisiones"><img src="media/b/b027.jpg" alt="SISAP · eventos y transmisiones" loading="lazy"></button>
-<button class="piece more" data-cap="SISAP · eventos y transmisiones"><img src="media/b/b028.jpg" alt="SISAP · eventos y transmisiones" loading="lazy"></button>
-<button class="piece more" data-cap="SISAP · eventos y transmisiones"><img src="media/b/b029.jpg" alt="SISAP · eventos y transmisiones" loading="lazy"></button>
-</div>
-<button class="btn morebtn" type="button" data-more>Ver las 13 piezas</button></div>
-      <div class="client"><div class="client-head"><div><h3>Video</h3><p>Grabación, edición y publicación de cápsulas, comunicados y cobertura de eventos.</p></div><span class="tag">Guion · edición</span></div>
-      <div class="yt">
-<a href="https://www.youtube.com/watch?v=gDQ_6KwE0_c" target="_blank" rel="noopener"><div class="th"><img src="media/b/yt-gDQ_6KwE0_c.jpg" alt="" loading="lazy"></div><span>The state of Quantum Computing: últimos avances e implicaciones en ciberseguridad (CSC 2026)</span><small>SISAP · YouTube</small></a>
-<a href="https://www.youtube.com/watch?v=oqnOi32ZnOg" target="_blank" rel="noopener"><div class="th"><img src="media/b/yt-oqnOi32ZnOg.jpg" alt="" loading="lazy"></div><span>Historias de Ciberseguridad: incidentes reales y lecciones del 2024 (Cyber Caffeine #24)</span><small>SISAP · YouTube</small></a>
-<a href="https://www.youtube.com/watch?v=c8K-1IcPPUY" target="_blank" rel="noopener"><div class="th"><img src="media/b/yt-c8K-1IcPPUY.jpg" alt="" loading="lazy"></div><span>CATFISH: ¿esa "persona perfecta" es real?</span><small>SISAP · YouTube</small></a>
-<a href="https://www.youtube.com/watch?v=Nm7lPgGDvTQ" target="_blank" rel="noopener"><div class="th"><img src="media/b/yt-Nm7lPgGDvTQ.jpg" alt="" loading="lazy"></div><span>¡Protege tu WhatsApp en 1 minuto!</span><small>SISAP · YouTube</small></a>
-<a href="https://www.youtube.com/watch?v=03GOmFT4UEA" target="_blank" rel="noopener"><div class="th"><img src="media/b/yt-03GOmFT4UEA.jpg" alt="" loading="lazy"></div><span>Comunicado oficial: falla con actualización de CrowdStrike</span><small>SISAP · YouTube</small></a>
-<a href="https://www.youtube.com/watch?v=j-lS__GA1dc" target="_blank" rel="noopener"><div class="th"><img src="media/b/yt-j-lS__GA1dc.jpg" alt="" loading="lazy"></div><span>Gran cierre CSC 2026: clase de cocina y celebración</span><small>SISAP · YouTube</small></a>
-</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- DISEÑO -->
-  <section class="block paper" id="diseno" aria-labelledby="h-dis">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2 data-n="10" id="h-dis"><span class="status past">Proyecto anterior</span>Branding<small>Logotipos y documentos de marca</small></h2>
-        <p>Identidad para empresas y emprendimientos, y documentos técnicos de producto, entregados listos para producción.</p>
-      </div>
-      <div class="spi" data-gallery>
-        <button class="tile t-white piece" data-cap="SPI · logotipo, versión principal"><img src="media/spi-logo-base.png" alt="Logo SPI en rojo sobre blanco" loading="lazy"></button>
-        <button class="tile t-red piece" data-cap="SPI · logotipo en negativo"><img src="media/spi-logo-blanco.png" alt="Logo SPI en blanco sobre rojo" loading="lazy"></button>
-        <div class="sheet">
-          <button class="piece" data-cap="SPI · data sheet HOSTAUDIT, página 1"><img src="media/spi-datasheet-1.jpg" alt="Data sheet HOSTAUDIT página 1" loading="lazy"></button>
-          <button class="piece" data-cap="SPI · data sheet HOSTAUDIT, página 2"><img src="media/spi-datasheet-2.jpg" alt="Data sheet HOSTAUDIT página 2" loading="lazy"></button>
-          <button class="piece" data-cap="SPI · data sheet HOSTAUDIT, página 3"><img src="media/spi-datasheet-3.jpg" alt="Data sheet HOSTAUDIT página 3" loading="lazy"></button>
-          <button class="piece" data-cap="SPI · data sheet HOSTAUDIT, página 4"><img src="media/spi-datasheet-4.jpg" alt="Data sheet HOSTAUDIT página 4" loading="lazy"></button>
-        </div>
-      </div>
-      <div class="spi-cap"><h3>SPI · ciberseguridad</h3><p>Logotipo con su versión en negativo y aplicación en el data sheet de producto (HOSTAUDIT): retícula, iconografía y jerarquía para un documento técnico de 4 páginas.</p></div>
-      <p class="label" style="margin:44px 0 14px">Polux Pet Shop &amp; Grooming · logotipo</p>
-      <div class="grid prod two-up" data-gallery>
-        <button class="piece" data-cap="Polux Pet Shop & Grooming · logo, opción A"><img src="media/polux-a.jpg" alt="Logo Polux opción A" loading="lazy"><span class="cap">Polux · logo</span></button>
-        <button class="piece" data-cap="Polux Pet Shop & Grooming · logo, opción B"><img src="media/polux-b.jpg" alt="Logo Polux opción B" loading="lazy"><span class="cap">Polux · variante</span></button>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- MAS CLIENTES -->
-  <section class="block ink" id="clientes" aria-labelledby="h-cli">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2 data-n="11" id="h-cli"><span class="status past">Proyectos anteriores</span>Otros proyectos<small>Salud, tecnología y marcas locales</small></h2>
-        <p>Contenido, identidad y video que hice para clínicas, empresas de tecnología, ONG y emprendimientos. Toca cada uno para ver las piezas.</p>
-      </div>
-      <details class="acc" open><summary><div><h3>Polux Dog Shop</h3><p>Contenido para redes de tienda y grooming de mascotas.</p></div><span class="tag">Pet shop · redes · 8 piezas</span></summary><div class="body">
-<div class="grid five" data-gallery>
-<button class="piece" data-cap="Polux Dog Shop"><img src="media/b/b071.jpg" alt="Polux Dog Shop" loading="lazy"></button>
-<button class="piece" data-cap="Polux Dog Shop"><img src="media/b/b072.jpg" alt="Polux Dog Shop" loading="lazy"></button>
-<button class="piece" data-cap="Polux Dog Shop"><img src="media/b/b073.jpg" alt="Polux Dog Shop" loading="lazy"></button>
-<button class="piece" data-cap="Polux Dog Shop"><img src="media/b/b074.jpg" alt="Polux Dog Shop" loading="lazy"></button>
-<button class="piece" data-cap="Polux Dog Shop"><img src="media/b/b075.jpg" alt="Polux Dog Shop" loading="lazy"></button>
-<button class="piece more" data-cap="Polux Dog Shop"><img src="media/b/b076.jpg" alt="Polux Dog Shop" loading="lazy"></button>
-<button class="piece more" data-cap="Polux Dog Shop"><img src="media/b/b077.jpg" alt="Polux Dog Shop" loading="lazy"></button>
-<button class="piece more" data-cap="Polux Dog Shop"><img src="media/b/b078.jpg" alt="Polux Dog Shop" loading="lazy"></button>
-</div></div></details>
-      <details class="acc"><summary><div><h3>Ecolimpio</h3><p>Contenido para un refill de productos de limpieza con enfoque ecológico en Chiquimulilla.</p></div><span class="tag">Emprendimiento sostenible · redes · 9 piezas</span></summary><div class="body">
-<div class="grid five" data-gallery>
-<button class="piece" data-cap="Ecolimpio"><img src="media/b/b100.jpg" alt="Ecolimpio" loading="lazy"></button>
-<button class="piece" data-cap="Ecolimpio"><img src="media/b/b101.jpg" alt="Ecolimpio" loading="lazy"></button>
-<button class="piece" data-cap="Ecolimpio"><img src="media/b/b102.jpg" alt="Ecolimpio" loading="lazy"></button>
-<button class="piece" data-cap="Ecolimpio"><img src="media/b/b103.jpg" alt="Ecolimpio" loading="lazy"></button>
-<button class="piece" data-cap="Ecolimpio"><img src="media/b/b104.jpg" alt="Ecolimpio" loading="lazy"></button>
-<button class="piece more" data-cap="Ecolimpio"><img src="media/b/b105.jpg" alt="Ecolimpio" loading="lazy"></button>
-<button class="piece more" data-cap="Ecolimpio"><img src="media/b/b106.jpg" alt="Ecolimpio" loading="lazy"></button>
-<button class="piece more" data-cap="Ecolimpio"><img src="media/b/b107.jpg" alt="Ecolimpio" loading="lazy"></button>
-<button class="piece more" data-cap="Ecolimpio"><img src="media/b/b108.jpg" alt="Ecolimpio" loading="lazy"></button>
-</div></div></details>
-      <details class="acc"><summary><div><h3>Apollo Cyber Resilience</h3><p>Logo y material para redes de una empresa especializada en respuesta a incidentes.</p></div><span class="tag">Ciberseguridad · logo y redes · 6 piezas</span></summary><div class="body">
-<div class="grid five" data-gallery>
-<button class="piece" data-cap="Apollo Cyber Resilience"><img src="media/b/b041.jpg" alt="Apollo Cyber Resilience" loading="lazy"></button>
-<button class="piece" data-cap="Apollo Cyber Resilience"><img src="media/b/b042.jpg" alt="Apollo Cyber Resilience" loading="lazy"></button>
-<button class="piece" data-cap="Apollo Cyber Resilience"><img src="media/b/b043.jpg" alt="Apollo Cyber Resilience" loading="lazy"></button>
-<button class="piece" data-cap="Apollo Cyber Resilience"><img src="media/b/b044.jpg" alt="Apollo Cyber Resilience" loading="lazy"></button>
-<button class="piece" data-cap="Apollo Cyber Resilience"><img src="media/b/b045.jpg" alt="Apollo Cyber Resilience" loading="lazy"></button>
-<button class="piece more" data-cap="Apollo Cyber Resilience"><img src="media/b/b046.jpg" alt="Apollo Cyber Resilience" loading="lazy"></button>
-</div></div></details>
-      <details class="acc"><summary><div><h3>Transforma Digital</h3><p>Contenido para redes de una empresa de tecnología.</p></div><span class="tag">Tecnología · redes · 8 piezas</span></summary><div class="body">
-<div class="grid five" data-gallery>
-<button class="piece" data-cap="Transforma Digital"><img src="media/b/b047.jpg" alt="Transforma Digital" loading="lazy"></button>
-<button class="piece" data-cap="Transforma Digital"><img src="media/b/b048.jpg" alt="Transforma Digital" loading="lazy"></button>
-<button class="piece" data-cap="Transforma Digital"><img src="media/b/b049.jpg" alt="Transforma Digital" loading="lazy"></button>
-<button class="piece" data-cap="Transforma Digital"><img src="media/b/b050.jpg" alt="Transforma Digital" loading="lazy"></button>
-<button class="piece" data-cap="Transforma Digital"><img src="media/b/b051.jpg" alt="Transforma Digital" loading="lazy"></button>
-<button class="piece more" data-cap="Transforma Digital"><img src="media/b/b052.jpg" alt="Transforma Digital" loading="lazy"></button>
-<button class="piece more" data-cap="Transforma Digital"><img src="media/b/b053.jpg" alt="Transforma Digital" loading="lazy"></button>
-<button class="piece more" data-cap="Transforma Digital"><img src="media/b/b054.jpg" alt="Transforma Digital" loading="lazy"></button>
-</div></div></details>
-      <details class="acc"><summary><div><h3>IRSI · Instituto de ciberseguridad</h3><p>Contenido para redes de un instituto de ciberseguridad con alcance regional.</p></div><span class="tag">Educación · redes · 5 piezas</span></summary><div class="body">
-<div class="grid five" data-gallery>
-<button class="piece" data-cap="IRSI"><img src="media/b/b055.jpg" alt="IRSI" loading="lazy"></button>
-<button class="piece" data-cap="IRSI"><img src="media/b/b056.jpg" alt="IRSI" loading="lazy"></button>
-<button class="piece" data-cap="IRSI"><img src="media/b/b057.jpg" alt="IRSI" loading="lazy"></button>
-<button class="piece" data-cap="IRSI"><img src="media/b/b058.jpg" alt="IRSI" loading="lazy"></button>
-<button class="piece" data-cap="IRSI"><img src="media/b/b059.jpg" alt="IRSI" loading="lazy"></button>
-</div></div></details>
-      <details class="acc"><summary><div><h3>Clínica Familiar Luis Ángel García</h3><p>Portadas y posts para Facebook e Instagram.</p></div><span class="tag">Salud · Hospital General San Juan de Dios · 11 piezas</span></summary><div class="body">
-<div class="grid five" data-gallery>
-<button class="piece" data-cap="Clínica Familiar Luis Ángel García"><img src="media/b/b060.jpg" alt="Clínica Familiar Luis Ángel García" loading="lazy"></button>
-<button class="piece" data-cap="Clínica Familiar Luis Ángel García"><img src="media/b/b061.jpg" alt="Clínica Familiar Luis Ángel García" loading="lazy"></button>
-<button class="piece" data-cap="Clínica Familiar Luis Ángel García"><img src="media/b/b062.jpg" alt="Clínica Familiar Luis Ángel García" loading="lazy"></button>
-<button class="piece" data-cap="Clínica Familiar Luis Ángel García"><img src="media/b/b063.jpg" alt="Clínica Familiar Luis Ángel García" loading="lazy"></button>
-<button class="piece" data-cap="Clínica Familiar Luis Ángel García"><img src="media/b/b064.jpg" alt="Clínica Familiar Luis Ángel García" loading="lazy"></button>
-<button class="piece more" data-cap="Clínica Familiar Luis Ángel García"><img src="media/b/b065.jpg" alt="Clínica Familiar Luis Ángel García" loading="lazy"></button>
-<button class="piece more" data-cap="Clínica Familiar Luis Ángel García"><img src="media/b/b066.jpg" alt="Clínica Familiar Luis Ángel García" loading="lazy"></button>
-<button class="piece more" data-cap="Clínica Familiar Luis Ángel García"><img src="media/b/b067.jpg" alt="Clínica Familiar Luis Ángel García" loading="lazy"></button>
-<button class="piece more" data-cap="Clínica Familiar Luis Ángel García"><img src="media/b/b068.jpg" alt="Clínica Familiar Luis Ángel García" loading="lazy"></button>
-<button class="piece more" data-cap="Clínica Familiar Luis Ángel García"><img src="media/b/b069.jpg" alt="Clínica Familiar Luis Ángel García" loading="lazy"></button>
-<button class="piece more" data-cap="Clínica Familiar Luis Ángel García"><img src="media/b/b070.jpg" alt="Clínica Familiar Luis Ángel García" loading="lazy"></button>
-</div></div></details>
-      <details class="acc"><summary><div><h3>Línea 1540</h3><p>Contenido para la página informativa nacional sobre VIH, ITS y temas relacionados.</p></div><span class="tag">Salud pública · VIH e ITS · 5 piezas</span></summary><div class="body">
-<div class="grid five" data-gallery>
-<button class="piece" data-cap="Línea 1540"><img src="media/b/b109.jpg" alt="Línea 1540" loading="lazy"></button>
-<button class="piece" data-cap="Línea 1540"><img src="media/b/b110.jpg" alt="Línea 1540" loading="lazy"></button>
-<button class="piece" data-cap="Línea 1540"><img src="media/b/b111.jpg" alt="Línea 1540" loading="lazy"></button>
-<button class="piece" data-cap="Línea 1540"><img src="media/b/b112.jpg" alt="Línea 1540" loading="lazy"></button>
-<button class="piece" data-cap="Línea 1540"><img src="media/b/b113.jpg" alt="Línea 1540" loading="lazy"></button>
-</div></div></details>
-      <details class="acc"><summary><div><h3>Asociación de Salud Integral</h3><p>Portadas, posts y material audiovisual.</p></div><span class="tag">ONG · redes y video · 9 piezas</span></summary><div class="body">
-<div class="grid five" data-gallery>
-<button class="piece" data-cap="Asociación de Salud Integral"><img src="media/b/b114.jpg" alt="Asociación de Salud Integral" loading="lazy"></button>
-<button class="piece" data-cap="Asociación de Salud Integral"><img src="media/b/b115.jpg" alt="Asociación de Salud Integral" loading="lazy"></button>
-<button class="piece" data-cap="Asociación de Salud Integral"><img src="media/b/b116.jpg" alt="Asociación de Salud Integral" loading="lazy"></button>
-<button class="piece" data-cap="Asociación de Salud Integral"><img src="media/b/b117.jpg" alt="Asociación de Salud Integral" loading="lazy"></button>
-<button class="piece" data-cap="Asociación de Salud Integral"><img src="media/b/b118.jpg" alt="Asociación de Salud Integral" loading="lazy"></button>
-<button class="piece more" data-cap="Asociación de Salud Integral"><img src="media/b/b119.jpg" alt="Asociación de Salud Integral" loading="lazy"></button>
-<button class="piece more" data-cap="Asociación de Salud Integral"><img src="media/b/b120.jpg" alt="Asociación de Salud Integral" loading="lazy"></button>
-<button class="piece more" data-cap="Asociación de Salud Integral"><img src="media/b/b121.jpg" alt="Asociación de Salud Integral" loading="lazy"></button>
-<button class="piece more" data-cap="Asociación de Salud Integral"><img src="media/b/b122.jpg" alt="Asociación de Salud Integral" loading="lazy"></button>
-</div></div></details>
-      <details class="acc"><summary><div><h3>Laboratorio Clínico Los Ángeles</h3><p>Posts para redes sociales.</p></div><span class="tag">Salud · redes · 9 piezas</span></summary><div class="body">
-<div class="grid five" data-gallery>
-<button class="piece" data-cap="Laboratorio Clínico Los Ángeles"><img src="media/b/b091.jpg" alt="Laboratorio Clínico Los Ángeles" loading="lazy"></button>
-<button class="piece" data-cap="Laboratorio Clínico Los Ángeles"><img src="media/b/b092.jpg" alt="Laboratorio Clínico Los Ángeles" loading="lazy"></button>
-<button class="piece" data-cap="Laboratorio Clínico Los Ángeles"><img src="media/b/b093.jpg" alt="Laboratorio Clínico Los Ángeles" loading="lazy"></button>
-<button class="piece" data-cap="Laboratorio Clínico Los Ángeles"><img src="media/b/b094.jpg" alt="Laboratorio Clínico Los Ángeles" loading="lazy"></button>
-<button class="piece" data-cap="Laboratorio Clínico Los Ángeles"><img src="media/b/b095.jpg" alt="Laboratorio Clínico Los Ángeles" loading="lazy"></button>
-<button class="piece more" data-cap="Laboratorio Clínico Los Ángeles"><img src="media/b/b096.jpg" alt="Laboratorio Clínico Los Ángeles" loading="lazy"></button>
-<button class="piece more" data-cap="Laboratorio Clínico Los Ángeles"><img src="media/b/b097.jpg" alt="Laboratorio Clínico Los Ángeles" loading="lazy"></button>
-<button class="piece more" data-cap="Laboratorio Clínico Los Ángeles"><img src="media/b/b098.jpg" alt="Laboratorio Clínico Los Ángeles" loading="lazy"></button>
-<button class="piece more" data-cap="Laboratorio Clínico Los Ángeles"><img src="media/b/b099.jpg" alt="Laboratorio Clínico Los Ángeles" loading="lazy"></button>
-</div></div></details>
-      <details class="acc"><summary><div><h3>Video en salud</h3><p>Video demostrativo, cápsulas y animación educativa.</p></div><span class="tag">Grabación · edición · animación · 3 videos</span></summary><div class="body">
-      <div class="yt">
-<a href="https://www.youtube.com/watch?v=RDrmd8IZrD0" target="_blank" rel="noopener"><div class="th"><img src="media/b/yt-RDrmd8IZrD0.jpg" alt="" loading="lazy"></div><span>¿Cómo es hacerse la prueba de VIH?</span><small>Asociación de Salud Integral · YouTube</small></a>
-<a href="https://www.youtube.com/watch?v=m0O40Q0QrAo" target="_blank" rel="noopener"><div class="th"><img src="media/b/yt-m0O40Q0QrAo.jpg" alt="" loading="lazy"></div><span>Secuenciación SARS-CoV-2</span><small>Asociación de Salud Integral · YouTube</small></a>
-<a href="https://www.youtube.com/watch?v=AQfnfDoBj60" target="_blank" rel="noopener"><div class="th"><img src="media/b/yt-AQfnfDoBj60.jpg" alt="" loading="lazy"></div><span>¿Qué son los métodos anticonceptivos?</span><small>Línea 1540 · YouTube</small></a>
-</div>
-      </div></details>
-      <details class="acc"><summary><div><h3>Fotografía</h3><p>Fotografía de producto, larga exposición y fotografía creativa con edición en Photoshop.</p></div><span class="tag">Producto · larga exposición · retrato · 11 piezas</span></summary><div class="body">
-<div class="grid wide3" data-gallery>
-<button class="piece" data-cap="Fotografía"><img src="media/b/b128.jpg" alt="Fotografía" loading="lazy"></button>
-<button class="piece" data-cap="Fotografía"><img src="media/b/b129.jpg" alt="Fotografía" loading="lazy"></button>
-<button class="piece" data-cap="Fotografía"><img src="media/b/b130.jpg" alt="Fotografía" loading="lazy"></button>
-<button class="piece" data-cap="Fotografía"><img src="media/b/b131.jpg" alt="Fotografía" loading="lazy"></button>
-<button class="piece" data-cap="Fotografía"><img src="media/b/b132.jpg" alt="Fotografía" loading="lazy"></button>
-<button class="piece" data-cap="Fotografía"><img src="media/b/b133.jpg" alt="Fotografía" loading="lazy"></button>
-<button class="piece more" data-cap="Fotografía"><img src="media/b/b134.jpg" alt="Fotografía" loading="lazy"></button>
-<button class="piece more" data-cap="Fotografía"><img src="media/b/b135.jpg" alt="Fotografía" loading="lazy"></button>
-<button class="piece more" data-cap="Fotografía"><img src="media/b/b136.jpg" alt="Fotografía" loading="lazy"></button>
-<button class="piece more" data-cap="Fotografía"><img src="media/b/b137.jpg" alt="Fotografía" loading="lazy"></button>
-<button class="piece more" data-cap="Fotografía"><img src="media/b/b138.jpg" alt="Fotografía" loading="lazy"></button>
-</div></div></details>
-      
-    </div>
-  </section>
-
-  <!-- TRAYECTORIA -->
-  <section class="block paper" id="trayectoria" aria-labelledby="h-tra">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2 data-n="12" id="h-tra">Trayectoria</h2>
-        <p>Trabajo anterior en redes corporativas, salud pública y producción audiovisual. Más piezas de esa etapa en <a href="https://www.behance.net/gallery/173897037/Portafolio-Jos-Marroquin-2026" target="_blank" rel="noopener">Behance</a>.</p>
-      </div>
-      <div class="timeline">
-        <div class="job"><span class="when">2019 – hoy</span><div><h3>JOS Studio · freelance</h3><p>Community management, diseño y video para Arena Racing GT, Beguater, Finis Guatemala, Andrew Hazbun Specialized Center, Funny Ride Go Karts, JP Financial (vía Hey Paul, España), Polux, SPI y Automatic Assets, entre otros.</p></div></div>
-        <div class="job"><span class="when">May – jul 2026</span><div><h3>Huddle Sports Media · Diseñador multimedia (remoto)</h3><p>Piezas para las redes deportivas de FOX Central America (marcadores, galerías y tune-ins en 4:5, 9:16 y 16:9) y automatización del maquetado en Photoshop.</p></div></div>
-        <div class="job"><span class="when">Dic 2022 – mar 2026</span><div><h3>SISAP · Regional Community Manager</h3><p>Redes regionales de una empresa de ciberseguridad. Campaña de LinkedIn Ads en 8 países, línea gráfica y transmisión en vivo (vMix, ATEM) de la SISAP Cybersecurity Conference, email marketing en Clientify y un podcast corporativo publicado en Spotify y Apple Podcasts.</p></div></div>
-        <div class="job"><span class="when">Jul 2021 – ene 2023</span><div><h3>Hospital General San Juan de Dios · Diseño y redes</h3><p>Redes de la Clínica Familiar Luis Ángel García y de la Línea 1540 (VIH e ITS): posts, videos educativos, animación, material impreso y exterior.</p></div></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACTO -->
   <section class="ink" id="contacto"><div class="wrap contact" aria-labelledby="h-ct">
     <p class="label">¿Tienes una marca que necesita contenido, video y resultados? Trabajo remoto, freelance o por proyecto.</p>
     <h2 id="h-ct">Hable<span>mos</span></h2>

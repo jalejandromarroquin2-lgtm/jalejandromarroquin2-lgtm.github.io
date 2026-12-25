@@ -180,7 +180,13 @@
     <image:image><image:loc>https://josemarroquin.me/media/spi-logo-base.png</image:loc></image:image>
     <image:image><image:loc>https://josemarroquin.me/media/spi-logo-blanco.png</image:loc></image:image>
   </url>
-  <url>
+    <url>
+    <loc>https://josemarroquin.me/portafolio/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+<url>
     <loc>https://josemarroquin.me/funny-ride/</loc>
     <lastmod>2026-10-19</lastmod>
     <changefreq>weekly</changefreq>
